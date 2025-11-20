@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Singing Scale Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Singing Scale Visualizer</h1>
+    <p>Click the "Start" button and allow microphone access. The visualizer will react to your singing.</p>
+    
+    <button id="micButton">Start</button>
+    <p id="statusMessage">Click 'Start' to begin.</p>
+    
+    <canvas id="scaleCanvas" width="800" height="600"></canvas>
+
+    <!-- Load mein.js as a module. It will import pitchy.js itself. -->
+    <script type="module" src="mein.js"></script>
+</body>
+</html>

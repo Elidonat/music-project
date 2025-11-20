@@ -1,0 +1,29 @@
+body {
+    font-family: sans-serif;
+    text-align: center;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+canvas {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    display: block;
+    margin: 0 auto;
+}
+
+button {
+    font-size: 1.2em;
+    padding: 10px 25px;
+    margin: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #888;
+}
+
+#statusMessage {
+    font-size: 1.1em;
+    font-weight: bold;
+    height: 25px; /* Prevents layout shift when text changes */
+}
+
